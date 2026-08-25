@@ -21,7 +21,7 @@ I propose that the underlying signal reflects what I term the ora – an envelop
 
 ## Citation
 
-Keynan, M. *Detecting AI-Generated Images Without Machine Learning: Edge Fractal Dimension as a Physics-Based Discriminator.* Zenodo. https://doi.org/10.5281/zenodo.19145337
+Keynan, M. *Detecting AI-Generated Images Without Machine Learning: Edge Fractal Dimension as a Physics-Based Discriminator.* Zenodo. https://doi.org/10.5281/zenodo.19145336 (concept DOI — always resolves to the latest version)
 
 ## License
 
